@@ -1,4 +1,4 @@
-package ru.otus.arch
+package ru.otus.arch.business
 
 import platform.UIKit.UIDevice
 

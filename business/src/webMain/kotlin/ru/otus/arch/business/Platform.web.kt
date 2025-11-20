@@ -1,4 +1,4 @@
-package ru.otus.arch
+package ru.otus.arch.business
 
 
 class WebPlatform: Platform, CommonPlatform by CommonPlatform.Impl {

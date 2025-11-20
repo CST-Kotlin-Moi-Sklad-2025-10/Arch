@@ -1,4 +1,4 @@
-package ru.otus.arch
+package ru.otus.arch.business
 
 class JVMPlatform: Platform, CommonPlatform by CommonPlatform.Impl {
     override val name: String = "Java Desktop: ${System.getProperty("java.version")}"

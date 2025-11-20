@@ -28,6 +28,9 @@ mockmp = "2.0.2"
 okio = "3.16.0"
 dataStore = "1.1.7"
 poet = "2.2.0"
+kotlinStdlib = "2.2.20"
+runner = "1.7.0"
+core = "1.7.0"
 
 [libraries]
 kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
@@ -71,6 +74,9 @@ napier = { module = "io.github.aakira:napier", version.ref = "napier" }
 kodein = { module = "org.kodein.di:kodein-di", version.ref = "kodein"}
 okio = { module = "com.squareup.okio:okio", version.ref = "okio" }
 kotlin-poet = { module = "com.squareup:kotlinpoet", version.ref = "poet" }
+kotlin-stdlib = { group = "org.jetbrains.kotlin", name = "kotlin-stdlib", version.ref = "kotlinStdlib" }
+androidx-runner = { group = "androidx.test", name = "runner", version.ref = "runner" }
+androidx-core = { group = "androidx.test", name = "core", version.ref = "core" }
 
 [plugins]
 androidApplication = { id = "com.android.application", version.ref = "agp" }
@@ -84,3 +90,5 @@ kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref =
 kotlinSerialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
 google-ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 mockmp = { id = "org.kodein.mock.mockmp", version.ref = "mockmp" }
+android-kotlin-multiplatform-library = { id = "com.android.kotlin.multiplatform.library", version.ref = "agp" }
+android-lint = { id = "com.android.lint", version.ref = "agp" }

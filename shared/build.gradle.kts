@@ -29,6 +29,7 @@ kotlin {
 
     sourceSets {
         commonMain.dependencies {
+            implementation(projects.business)
             implementation(projects.domain)
             implementation(projects.basicauth)
             implementation(libs.kotlinx.coroutinesCore)
@@ -36,15 +37,9 @@ kotlin {
             implementation(libs.kotlinx.serialization.json)
             implementation(libs.kotlinx.datetime)
             implementation(libs.kotlinx.io)
-            implementation(libs.ktor.client.core)
-            implementation(libs.ktor.client.cio)
-            implementation(libs.ktor.client.contentNegotiation)
-            implementation(libs.ktor.client.auth)
-            implementation(libs.ktor.serialization.contentJson)
             implementation(libs.commonstatemachine.machine)
             implementation(libs.commonstatemachine.coroutines)
             implementation(libs.kodein)
-            implementation(libs.napier)
         }
         commonTest.dependencies {
             implementation(projects.domainmock)
