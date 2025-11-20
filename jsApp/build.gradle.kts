@@ -22,6 +22,7 @@ kotlin {
 
     sourceSets {
         commonMain.dependencies {
+            implementation(projects.business)
             implementation(projects.domain)
             implementation(projects.shared)
             implementation(projects.memory)

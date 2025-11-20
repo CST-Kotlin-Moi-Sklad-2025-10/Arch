@@ -17,10 +17,10 @@ import org.kodein.mock.tests.TestsWithMocks
 import ru.otus.arch.data.AppGesture
 import ru.otus.arch.data.AppUiState
 import ru.otus.arch.domain.session.SessionManager
-import ru.otus.arch.net.usecase.AddUser
-import ru.otus.arch.net.usecase.DeleteUser
-import ru.otus.arch.net.usecase.LoadUserProfile
-import ru.otus.arch.net.usecase.LoadUsers
+import ru.otus.arch.domain.uc.AddUser
+import ru.otus.arch.domain.uc.DeleteUser
+import ru.otus.arch.domain.uc.LoadUserProfile
+import ru.otus.arch.domain.uc.LoadUsers
 import kotlin.test.AfterTest
 import kotlin.test.BeforeTest
 
