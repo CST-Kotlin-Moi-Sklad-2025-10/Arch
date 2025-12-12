@@ -8,10 +8,12 @@ import ru.otus.arch.basicauth.api.BasicAuthApi
 import ru.otus.arch.basicauth.api.BasicAuthFlowHost
 import ru.otus.arch.basicauth.state.BasicStateFactory
 import ru.otus.arch.basicauth.state.LoginState
+import ru.otus.arch.basicauth.state.ForgotPasswordState
 
 val basicAuthModule = DI.Module("basicAuth") {
     bindProvider { LoginState.Factory(instance()) }
+    bindProvider { ForgotPasswordState.Factory() }
     bindFactory<BasicAuthFlowHost, BasicAuthApi> { flowHost: BasicAuthFlowHost ->
-        BasicStateFactory.Impl(flowHost, instance())
+        BasicStateFactory.Impl(flowHost, instance(), instance())
     }
 }
