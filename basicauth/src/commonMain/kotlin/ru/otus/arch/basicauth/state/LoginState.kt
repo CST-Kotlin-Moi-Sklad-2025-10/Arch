@@ -36,6 +36,9 @@ internal class LoginState(
             is BasicAuthGesture.PasswordChanged -> updateData {
                 copy(password = gesture.password)
             }
+            BasicAuthGesture.ForgotPassword -> {
+                setMachineState(factory.forgotPassword(error))
+            }
             BasicAuthGesture.Action -> {
                 login()
             }

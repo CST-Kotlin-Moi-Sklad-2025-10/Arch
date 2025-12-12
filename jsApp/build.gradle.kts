@@ -25,6 +25,7 @@ kotlin {
             implementation(projects.domain)
             implementation(projects.shared)
             implementation(projects.memory)
+            implementation(projects.network)
             implementation(libs.kotlinx.coroutinesCore)
             implementation(libs.kodein)
         }
